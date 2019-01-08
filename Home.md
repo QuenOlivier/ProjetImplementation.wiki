@@ -3,6 +3,7 @@
 ## But du projet 
 
 Le but de ce projet est de contrôler un robot parallèle à deux degrés de libertés, afin de lui faire suivre une trajectoire en 2D avec son effecteur.
+**For English readers :** feel free to contact the author of this Wiki for information or if you have any questions as the Wiki is in French
 
 ## Matériel
 
@@ -15,7 +16,7 @@ Le but de ce projet est de contrôler un robot parallèle à deux degrés de lib
 * Pauline GIL 
 * Thomas LEFEVRE
 * Maël BERTRAND
-* Quentin OLIVIER
+* Quentin OLIVIER (Wiki maintainer) : quentin.olivier1996@gmail.com
 
 ## Sommaire
 
