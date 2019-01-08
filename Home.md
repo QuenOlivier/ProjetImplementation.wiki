@@ -20,6 +20,7 @@ Le but de ce projet est de contrôler un robot parallèle à deux degrés de lib
 ## Sommaire
 
 1. Installation du matériel
+2. Initialisation
 
 ## Références 
 
