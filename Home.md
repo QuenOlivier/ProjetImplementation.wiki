@@ -10,6 +10,7 @@ Le but de ce projet est de contrôler un robot parallèle à deux degrés de lib
 * Une carte microcontrôleur **BeagleBone Black**
 * Une carte driver **DF-MD** Dual H-Bridge de DF Robot
 * Deux moteurs **A-Max** de Maxon
+* Un robot tel que presenté dans le dossier **capture**
 
 ## Equipe du projet 
 
